@@ -1,7 +1,7 @@
 project(
-    'io.elementary.settings.printers',
+    'com.oculusdesktop.settings.printers',
     'vala', 'c',
-    version: '8.0.2'
+    version: '27.0'
 )
 
 gnome = import('gnome')
