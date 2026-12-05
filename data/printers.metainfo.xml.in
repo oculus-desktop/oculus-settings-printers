@@ -9,32 +9,32 @@
   <icon type="stock">printer</icon>
   <name>Printer Settings</name>
   <summary>Configure printers, manage print queues, and view ink levels</summary>
+  <description>
+    <p>Based on upstream work by elementary, Inc.</p>
+  </description>
 
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/elementary/settings-printers/8.0.1/data/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/elementary/settings-printers/8.0.1/data/screenshot-page-setup.png</image>
+      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot-page-setup.png</image>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/elementary/settings-printers/8.0.1/data/screenshot-settings.png</image>
+      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot-settings.png</image>
     </screenshot>
   </screenshots>
 
   <content_rating type="oars-1.1" />
 
-  <url type="bugtracker">https://github.com/elementary/settings-printers/issues</url>
-  <url type="donation">https://elementary.io/get-involved#funding</url>
-  <url type="help">https://github.com/elementary/settings-printers/discussions</url>
-  <url type="homepage">https://elementary.io/</url>
-  <url type="translate">https://l10n.elementary.io/engage/settings/</url>
+  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
+  <url type="help">https://oculusdesktop.com/help</url>
+  <url type="homepage">https://oculusdesktop.com/</url>
 
-  <developer id="org.elementaryos">
-    <name>elementary, Inc.</name>
+  <developer id="com.oculusdesktop">
+    <name>Oculus Desktop Project</name>
   </developer>
-  <project_group>elementary</project_group>
-  <update_contact>contact_at_elementary.io</update_contact>
+  <project_group>Oculus Desktop</project_group>
 
   <releases>
     <release version="8.0.2" date="2025-11-17" urgency="medium">
@@ -45,7 +45,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/settings-printers/pull/212">No maximize/unmaximize button in the headerbar</issue>
+        <issue>No maximize/unmaximize button in the headerbar</issue>
       </issues>
     </release>
 
@@ -69,7 +69,7 @@
         </ul>
       </description>
       <issues>
-        <issue url="https://github.com/elementary/settings-printers/issues/155">Inconsistent vertical spacing of buttons</issue>
+        <issue>Inconsistent vertical spacing of buttons</issue>
       </issues>
     </release>
 
