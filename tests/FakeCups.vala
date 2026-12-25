@@ -100,6 +100,19 @@ namespace FakeCups {
         m.numbers (INTEGER, "time-at-completed", { state == 9 ? 1700000100 : 0 });
     }
 
+    private void ppd (Message m, string name, string make, string make_and_model) {
+        m.byte (PRINTER_GROUP);
+        m.text (NAME, "ppd-name", name);
+        m.text (LANGUAGE, "ppd-natural-language", "en");
+        m.text (TEXT, "ppd-make", make);
+        m.text (TEXT, "ppd-make-and-model", make_and_model);
+        m.text (TEXT, "ppd-device-id", "MFG:%s;".printf (make));
+        m.text (TEXT, "ppd-product", "(%s)".printf (make_and_model));
+        m.text (TEXT, "ppd-psversion", "(3010) 0");
+        m.text (KEYWORD, "ppd-type", "postscript");
+        m.numbers (INTEGER, "ppd-model-number", { 1 });
+    }
+
     private uint8[] answer (uint8[] request) {
         var operation = request[2] << 8 | request[3];
         var m = new Message ();
@@ -134,6 +147,11 @@ namespace FakeCups {
                 m.numbers (ENUM, "orientation-requested-default", { 4 });
                 m.texts (KEYWORD, "output-bin-supported", { "face-up", "face-down" });
                 m.text (KEYWORD, "output-bin-default", "face-down");
+                break;
+            case 0x400c: /* CUPS-Get-PPDs */
+                ppd (m, "acme-3000.ppd", "Acme", "Acme 3000 Pro");
+                ppd (m, "acme-100.ppd", "Acme", "Acme 100 (recommended)");
+                ppd (m, "zeta.ppd", "Zeta", "Zeta One");
                 break;
             case 0x0016: /* Create-Printer-Subscriptions */
                 m.byte (SUBSCRIPTION_GROUP);

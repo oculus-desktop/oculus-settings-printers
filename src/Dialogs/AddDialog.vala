@@ -143,7 +143,7 @@ public class Printers.AddDialog : Granite.Dialog {
             string error;
             GLib.HashTable<string, string> devices;
             yield Cups.get_pk_helper ().devices_get (CUPS.TIMEOUT_DEFAULT, -1, {}, {}, out error, out devices);
-            if (error != null) {
+            if (error == null || error == "") {
                 var tempdevices = new Gee.HashMap<int, Printers.TempDevice> (null, null);
                 devices.foreach ((key, val) => {
                     var key_vars = key.split (":", 2);
@@ -452,7 +452,10 @@ public class Printers.AddDialog : Granite.Dialog {
                 var driver = new Printers.DeviceDriver ();
                 while (attr != null) {
                     if (attr.get_name () == null) {
-                        drivers.add (driver);
+                        // The first group describes the reply, not a driver
+                        if (driver != null && driver.ppd_name != null) {
+                            drivers.add (driver);
+                        }
                         driver = null;
                         attr = request.next_attribute ();
                         continue;
@@ -493,6 +496,11 @@ public class Printers.AddDialog : Granite.Dialog {
                     }
 
                     attr = request.next_attribute ();
+                }
+
+                // No separator follows the last driver
+                if (driver != null && driver.ppd_name != null) {
+                    drivers.add (driver);
                 }
             } else {
                 critical ("Error: %s", request.get_status_code ().to_string ());
