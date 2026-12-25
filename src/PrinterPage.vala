@@ -31,6 +31,7 @@ public class Printers.PrinterPage : Switchboard.SettingsPage {
             halign = Gtk.Align.CENTER,
             stack = stack
         };
+        Marble.StackSwitcher.style (stack_switcher);
 
         var sizegroup = new Gtk.SizeGroup (HORIZONTAL);
         var switcher_child = stack_switcher.get_first_child ();

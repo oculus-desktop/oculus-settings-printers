@@ -47,6 +47,8 @@ shared_module(
         dependency('granite-7', version: '>=7.4.0'),
         dependency('gtk4'),
         dependency('libadwaita-1', version: '>=1.4'),
+        dependency('marble-7'),
+        dependency('marble-core-1'),  # for the types in Marble's vapi
         meson.get_compiler('vala').find_library('posix'),
         cups_dep,
         switchboard_dep
