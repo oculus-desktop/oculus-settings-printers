@@ -19,4 +19,5 @@ add_project_arguments(
 
 subdir('data')
 subdir('src')
+subdir('tests')
 subdir('po')
