@@ -54,7 +54,12 @@ public class Printers.PrinterPage : Switchboard.SettingsPage {
         print_test.clicked.connect (() => print_test_page ());
 
         printer.bind_property ("info", this, "title");
-        printer.bind_property ("location", this, "description", SYNC_CREATE);
+        // The printer's location, where it has one
+        printer.bind_property ("location", this, "description", SYNC_CREATE, (binding, location, ref text) => {
+            var place = location.get_string ();
+            text.set_string (place != "" ? Markup.escape_text (place) : _("Manage the print queue, page setup and supplies."));
+            return true;
+        });
 
         status_switch.active = printer.is_enabled;
         print_test.sensitive = status_switch.active;
