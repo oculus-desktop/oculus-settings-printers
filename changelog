@@ -1,0 +1,19 @@
+* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-5
+- test: cover adding and removing printers; fix what the tests found
+
+* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-4
+- style: accent tabs inside the page
+
+* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-3
+- ci: release from a green main
+- test: cover the printers page against a fake print server; run tests in CI
+
+* Fri Dec 25 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-2
+- Describe every settings page
+
+* Sat Dec 05 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 27.0-1
+- Oculus Desktop 27.0: version and tag 27.0-1 (upstream base 8.0.2); app IDs are com.oculusdesktop.*
+
+* Thu Dec 03 2026 Oculus Desktop <noreply@oculus-desktop.invalid> - 8.0.2-1
+- Initial package from tag 8.0.2
+

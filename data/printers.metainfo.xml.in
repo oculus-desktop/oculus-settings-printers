@@ -13,17 +13,6 @@
     <p>Based on upstream work by elementary, Inc.</p>
   </description>
 
-  <screenshots>
-    <screenshot type="default">
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot.png</image>
-    </screenshot>
-    <screenshot>
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot-page-setup.png</image>
-    </screenshot>
-    <screenshot>
-      <image>https://raw.githubusercontent.com/oculus-desktop/oculus-settings-printers/HEAD/data/screenshot-settings.png</image>
-    </screenshot>
-  </screenshots>
 
   <content_rating type="oars-1.1" />
 
