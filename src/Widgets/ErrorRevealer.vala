@@ -16,7 +16,7 @@ private class Printers.ErrorRevealer : Gtk.Box {
             wrap = true,
             xalign = 1
         };
-        label_widget.get_style_context ().add_class (Granite.STYLE_CLASS_SMALL_LABEL);
+        label_widget.get_style_context ().add_class ("small-label");
 
         var revealer = new Gtk.Revealer () {
             child = label_widget,

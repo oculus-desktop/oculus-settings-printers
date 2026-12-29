@@ -57,7 +57,7 @@ public class Printers.PrinterList : Gtk.Box {
         toolbarview.add_bottom_bar (actionbar);
 
         append (toolbarview);
-        add_css_class (Granite.STYLE_CLASS_SIDEBAR);
+        add_css_class ("sidebar");
 
         list_box.row_selected.connect ((row) => {
             if (row != null) {

@@ -39,7 +39,7 @@ namespace Printers {
                     show_start_title_buttons = false,
                     show_back_button = false
                 };
-                header_bar.add_css_class (Granite.STYLE_CLASS_FLAT);
+                header_bar.add_css_class ("flat");
 
                 var empty_alert = new Granite.Placeholder (_("No Printers Available")) {
                     description = _("Connect to a printer by clicking the icon in the toolbar below."),

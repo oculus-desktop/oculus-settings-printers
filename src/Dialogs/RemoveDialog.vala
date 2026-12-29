@@ -19,7 +19,7 @@ public class Printers.RemoveDialog : Granite.MessageDialog {
 
     construct {
         var button = add_button (_("Remove"), 0);
-        button.add_css_class (Granite.STYLE_CLASS_DESTRUCTIVE_ACTION);
+        button.add_css_class ("destructive-action");
 
         response.connect (on_response);
     }

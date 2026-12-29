@@ -44,7 +44,7 @@ public class Printers.JobRow : Gtk.ListBoxRow {
 
     construct {
         var icon = new Gtk.Image.from_gicon (job.get_file_icon ());
-        icon.add_css_class (Granite.STYLE_CLASS_LARGE_ICONS);
+        icon.add_css_class ("large-icons");
 
         job_state_icon = new Gtk.Image () {
             gicon = job.state_icon (),
@@ -67,18 +67,18 @@ public class Printers.JobRow : Gtk.ListBoxRow {
             halign = Gtk.Align.START,
             ellipsize = Pango.EllipsizeMode.END
         };
-        state_label.add_css_class (Granite.STYLE_CLASS_SMALL_LABEL);
+        state_label.add_css_class ("small-label");
 
         date_label = new Gtk.Label (Granite.DateTime.get_relative_datetime (job.creation_time)) {
             halign = Gtk.Align.END
         };
-        date_label.add_css_class (Granite.STYLE_CLASS_DIM_LABEL);
+        date_label.add_css_class ("dim-label");
 
         var cancel_button = new Gtk.Button.from_icon_name ("process-stop-symbolic") {
             tooltip_text = _("Cancel")
         };
-        cancel_button.add_css_class (Granite.STYLE_CLASS_FLAT);
-        cancel_button.add_css_class (Granite.STYLE_CLASS_ACCENT);
+        cancel_button.add_css_class ("flat");
+        cancel_button.add_css_class ("accent");
         cancel_button.add_css_class ("red");
 
         start_pause_button = new Gtk.Button () {

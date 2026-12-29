@@ -23,7 +23,7 @@ public class Printers.JobsView : Gtk.Frame {
         list_box = new Gtk.ListBox () {
             selection_mode = SINGLE
         };
-        list_box.add_css_class (Granite.STYLE_CLASS_RICH_LIST);
+        list_box.add_css_class ("rich-list");
         list_box.set_placeholder (alert);
         list_box.set_header_func ((Gtk.ListBoxUpdateHeaderFunc) update_header);
         list_box.set_sort_func ((Gtk.ListBoxSortFunc) compare);
@@ -47,7 +47,7 @@ public class Printers.JobsView : Gtk.Frame {
         clear_button_label.mnemonic_widget = clear_button;
 
         var actionbar = new Gtk.ActionBar ();
-        actionbar.add_css_class (Granite.STYLE_CLASS_FLAT);
+        actionbar.add_css_class ("flat");
         actionbar.pack_start (clear_button);
 
         var box = new Gtk.Box (VERTICAL, 0);

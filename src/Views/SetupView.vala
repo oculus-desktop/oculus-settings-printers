@@ -20,7 +20,7 @@ public class Printers.OptionsPage : Gtk.Grid {
         var pages_box = new Gtk.Box (HORIZONTAL, 0) {
             homogeneous = true
         };
-        pages_box.add_css_class (Granite.STYLE_CLASS_LINKED);
+        pages_box.add_css_class ("linked");
 
         if (pages_per_sheet.size == 1) {
             pages_box.sensitive = false;

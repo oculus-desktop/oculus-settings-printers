@@ -20,6 +20,6 @@ public class Printers.ClearQueueDialog : Granite.MessageDialog {
 
     construct {
         var button = add_button (_("Clear All"), Gtk.ResponseType.OK);
-        button.add_css_class (Granite.STYLE_CLASS_DESTRUCTIVE_ACTION);
+        button.add_css_class ("destructive-action");
     }
 }

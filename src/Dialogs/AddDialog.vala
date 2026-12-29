@@ -86,7 +86,7 @@ public class Printers.AddDialog : Granite.Dialog {
         var next_button = new Gtk.Button.with_label (_("Next")) {
             sensitive = false
         };
-        next_button.add_css_class (Granite.STYLE_CLASS_SUGGESTED_ACTION);
+        next_button.add_css_class ("suggested-action");
 
         var button_box = new Gtk.Box (HORIZONTAL, 0);
         button_box.add_css_class ("dialog-action-area");
@@ -250,7 +250,7 @@ public class Printers.AddDialog : Granite.Dialog {
         var connection_error = new ErrorRevealer (
             _("Connection uri must contain “://“")
         );
-        connection_error.add_css_class (Granite.STYLE_CLASS_ERROR);
+        connection_error.add_css_class ("error");
 
         description_entry = new Granite.ValidatedEntry () {
             hexpand = true,
@@ -266,7 +266,7 @@ public class Printers.AddDialog : Granite.Dialog {
         var description_error = new ErrorRevealer (
             _("Description cannot be empty")
         );
-        description_error.add_css_class (Granite.STYLE_CLASS_ERROR);
+        description_error.add_css_class ("error");
 
         var location_entry = new Gtk.Entry () {
             hexpand = true,
@@ -341,7 +341,7 @@ public class Printers.AddDialog : Granite.Dialog {
         add_printer_button = new Gtk.Button.with_label (_("Add Printer")) {
             sensitive = false
         };
-        add_printer_button.add_css_class (Granite.STYLE_CLASS_SUGGESTED_ACTION);
+        add_printer_button.add_css_class ("suggested-action");
 
         var button_box = new Gtk.Box (HORIZONTAL, 0) {
             halign = END,
@@ -693,7 +693,7 @@ public class Printers.AddDialog : Granite.Dialog {
                 margin_start = 12,
                 xalign = 0
             };
-            add_css_class (Granite.STYLE_CLASS_MENUITEM);
+            add_css_class ("menuitem");
 
             child = label;
         }
@@ -718,8 +718,8 @@ public class Printers.AddDialog : Granite.Dialog {
                 halign = Gtk.Align.START,
                 ellipsize = Pango.EllipsizeMode.MIDDLE
             };
-            detail_label.add_css_class (Granite.STYLE_CLASS_SMALL_LABEL);
-            detail_label.add_css_class (Granite.STYLE_CLASS_DIM_LABEL);
+            detail_label.add_css_class ("small-label");
+            detail_label.add_css_class ("dim-label");
 
             var box = new Gtk.Box (Gtk.Orientation.VERTICAL, 0) {
                 margin_top = 6,

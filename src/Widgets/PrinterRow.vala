@@ -40,22 +40,22 @@ public class Printers.PrinterRow : Gtk.ListBoxRow {
             hexpand = true,
             tooltip_text = _("Remove this printer")
         };
-        remove_button.add_css_class (Granite.STYLE_CLASS_FLAT);
+        remove_button.add_css_class ("flat");
 
         name_label = new Gtk.Label (null) {
             ellipsize = END,
             xalign = 0
         };
-        name_label.add_css_class (Granite.STYLE_CLASS_H3_LABEL);
+        name_label.add_css_class ("title-3");
 
         status_label = new Gtk.Label (null) {
             ellipsize = END,
             xalign = 0
         };
-        status_label.add_css_class (Granite.STYLE_CLASS_SMALL_LABEL);
+        status_label.add_css_class ("small-label");
 
         printer_image = new Gtk.Image.from_icon_name ("printer");
-        printer_image.add_css_class (Granite.STYLE_CLASS_LARGE_ICONS);
+        printer_image.add_css_class ("large-icons");
 
         status_image = new Gtk.Image.from_icon_name ("emblem-enabled") {
             halign = END,
